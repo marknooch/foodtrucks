@@ -1,14 +1,14 @@
 {
   "type": "FeatureCollection",
   "features": {
-    "type": "Feature",
     "geometry": {
-      "type": "Point",
       "coordinates": [
         "-122.41434852163367",
         "37.807501971018489"
-      ]
+      ],
+      "type": "Point"
     },
+    "type": "Feature",
     "properties": {
       "popupContent": "Guatemalan and Mexican Food"
     }
